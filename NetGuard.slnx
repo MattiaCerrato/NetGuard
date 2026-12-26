@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NetGuard.vcxproj" Id="8f8edd8c-1166-4707-a145-575bcd66702c" />
+</Solution>
